@@ -1,0 +1,19 @@
+{
+  "id": "bong-bay-ngoi-sao",
+  "name": "Bóng Bay Ngôi Sao",
+  "nameEn": "Pastel Star Balloons",
+  "description": "Chùm bóng bay màu pastel tạo không khí lễ hội mỗi ngày đi làm!",
+  "descriptionEn": "Pastel balloons bringing cheerful celebration vibes!",
+  "category": "decor",
+  "slot": "hanging",
+  "rarity": "rare",
+  "price": 70,
+  "minLevel": 2,
+  "image": "/content/assets/items/bong-bay-ngoi-sao.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

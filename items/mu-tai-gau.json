@@ -1,0 +1,19 @@
+{
+  "id": "mu-tai-gau",
+  "name": "Mũ Tai Gấu Dễ Thương",
+  "nameEn": "Cozy Bear Beanie",
+  "description": "Mũ len tai gấu ấm áp siêu cưng cho phòng máy lạnh!",
+  "descriptionEn": "An adorable bear-ear beanie for chilly office AC!",
+  "category": "accessory",
+  "slot": "head",
+  "rarity": "common",
+  "price": 35,
+  "minLevel": 1,
+  "image": "/content/assets/items/mu-tai-gau.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

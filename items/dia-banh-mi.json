@@ -1,0 +1,19 @@
+{
+  "id": "dia-banh-mi",
+  "name": "Đĩa Bánh Mì Sáng",
+  "nameEn": "Crispy Banh Mi",
+  "description": "Ổ bánh mì Việt Nam giòn rụm — bữa sáng quốc dân trước giờ vào làm!",
+  "descriptionEn": "A crispy Vietnamese Banh Mi — the ultimate office breakfast!",
+  "category": "decor",
+  "slot": "floor-right",
+  "rarity": "common",
+  "price": 35,
+  "minLevel": 1,
+  "image": "/content/assets/items/dia-banh-mi.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

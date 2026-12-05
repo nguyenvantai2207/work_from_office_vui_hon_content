@@ -1,0 +1,19 @@
+{
+  "id": "ban-co-vua",
+  "name": "Bàn Cờ Vua Mini",
+  "nameEn": "Mini Chess Set",
+  "description": "Góc chơi cờ thư giãn cùng đồng nghiệp sau giờ ăn trưa!",
+  "descriptionEn": "A mini chess board for friendly lunchtime matches!",
+  "category": "decor",
+  "slot": "floor-right",
+  "rarity": "rare",
+  "price": 80,
+  "minLevel": 2,
+  "image": "/content/assets/items/ban-co-vua.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

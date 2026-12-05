@@ -1,0 +1,19 @@
+{
+  "id": "huy-chuong-ben-bi",
+  "name": "Huy Chương Bền Bỉ",
+  "nameEn": "Consistency Medal",
+  "description": "Huy chương vàng ruy-băng xanh cổ vũ tinh thần kiên trì mỗi ngày!",
+  "descriptionEn": "A golden medal celebrating steady daily consistency!",
+  "category": "accessory",
+  "slot": "neck",
+  "rarity": "rare",
+  "price": 75,
+  "minLevel": 2,
+  "image": "/content/assets/items/huy-chuong-ben-bi.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

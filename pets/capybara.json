@@ -1,0 +1,38 @@
+{
+  "id": "capybara",
+  "name": "Capybara Thư Giãn",
+  "nameEn": "Chill Capybara",
+  "tagline": "Tâm bất biến giữa dòng deadline",
+  "taglineEn": "Unbothered and calm through every deadline",
+  "description": "Luôn giữ tâm thái bình tĩnh, thích đứng dậy uống nước và rủ đồng nghiệp đi cà phê.",
+  "descriptionEn": "Always calm under pressure and loves water breaks and coffee chats with teammates.",
+  "rarity": "common",
+  "affinity": "hydration_stretch",
+  "image": "/content/assets/pets/capybara.png",
+  "accentColor": "#d99b66",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Capy sơ sinh",
+    "Capy ngái ngủ",
+    "Capy tập đi",
+    "Capy chăm chỉ",
+    "Capy bình tĩnh",
+    "Capy khỏe khoắn",
+    "Capy sành điệu",
+    "Capy siêu cấp",
+    "Capy Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Baby Capy",
+    "Sleepy Capy",
+    "Waddling Capy",
+    "Diligent Capy",
+    "Zen Capy",
+    "Sporty Capy",
+    "Stylish Capy",
+    "Super Capy",
+    "Graduated Capy"
+  ],
+  "author": "@wfo-core"
+}

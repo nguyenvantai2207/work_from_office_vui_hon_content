@@ -1,0 +1,19 @@
+{
+  "id": "kinh-ram-ngoi-sao",
+  "name": "Kính Râm Ngôi Sao",
+  "nameEn": "Superstar Shades",
+  "description": "Kính râm hình ngôi sao cực cháy, nổi bật nhất góc văn phòng!",
+  "descriptionEn": "Bold star-shaped sunglasses for total superstar energy!",
+  "category": "accessory",
+  "slot": "eyes",
+  "rarity": "rare",
+  "price": 80,
+  "minLevel": 2,
+  "image": "/content/assets/items/kinh-ram-ngoi-sao.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

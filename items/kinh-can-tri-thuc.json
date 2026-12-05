@@ -1,0 +1,19 @@
+{
+  "id": "kinh-can-tri-thuc",
+  "name": "Kính Cận Tri Thức",
+  "nameEn": "Smart Round Glasses",
+  "description": "Kính gọng tròn chuẩn kỹ sư, đeo vào nhìn thông thái hẳn ra!",
+  "descriptionEn": "Classic round engineer glasses for instant smart vibes!",
+  "category": "accessory",
+  "slot": "eyes",
+  "rarity": "common",
+  "price": 40,
+  "minLevel": 1,
+  "image": "/content/assets/items/kinh-can-tri-thuc.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

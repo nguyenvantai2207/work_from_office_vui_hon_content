@@ -1,0 +1,19 @@
+{
+  "id": "ao-choang-sieu-nhan",
+  "name": "Áo Choàng Siêu Nhân",
+  "nameEn": "Heroic Red Cape",
+  "description": "Áo choàng đỏ bay phấp phới cho những ngày hoàn thành xuất sắc!",
+  "descriptionEn": "A fluttering red cape for superhero office days!",
+  "category": "accessory",
+  "slot": "back",
+  "rarity": "rare",
+  "price": 85,
+  "minLevel": 3,
+  "image": "/content/assets/items/ao-choang-sieu-nhan.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

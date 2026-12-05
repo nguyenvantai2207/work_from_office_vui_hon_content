@@ -1,0 +1,19 @@
+{
+  "id": "no-do-lich-lam",
+  "name": "Nơ Đỏ Lịch Lãm",
+  "nameEn": "Dapper Red Bowtie",
+  "description": "Chiếc nơ đỏ gọn gàng siêu cưng cho những ngày họp quan trọng!",
+  "descriptionEn": "A neat red bowtie for presentation and demo days!",
+  "category": "accessory",
+  "slot": "neck",
+  "rarity": "common",
+  "price": 35,
+  "minLevel": 1,
+  "image": "/content/assets/items/no-do-lich-lam.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

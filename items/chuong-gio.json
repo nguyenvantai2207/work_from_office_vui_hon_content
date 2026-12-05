@@ -1,0 +1,19 @@
+{
+  "id": "chuong-gio",
+  "name": "Chuông Gió Mùa Hè",
+  "nameEn": "Summer Wind Chime",
+  "description": "Chuông gió thủy tinh leng keng mang làn gió mát tới ban công!",
+  "descriptionEn": "A glass wind chime bringing a gentle breeze to your nest!",
+  "category": "decor",
+  "slot": "hanging",
+  "rarity": "common",
+  "price": 45,
+  "minLevel": 1,
+  "image": "/content/assets/items/chuong-gio.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

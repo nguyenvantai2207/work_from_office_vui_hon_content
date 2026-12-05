@@ -1,0 +1,19 @@
+{
+  "id": "chau-xuong-rong",
+  "name": "Chậu Xương Rồng Mini",
+  "nameEn": "Mini Desk Cactus",
+  "description": "Chậu xương rồng nhỏ xinh góc ban công, bền bỉ như tinh thần team mình!",
+  "descriptionEn": "A cute mini cactus thriving right on your wooden balcony!",
+  "category": "decor",
+  "slot": "floor-left",
+  "rarity": "common",
+  "price": 40,
+  "minLevel": 1,
+  "image": "/content/assets/items/chau-xuong-rong.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

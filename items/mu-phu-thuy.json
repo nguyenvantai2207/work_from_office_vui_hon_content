@@ -1,0 +1,19 @@
+{
+  "id": "mu-phu-thuy",
+  "name": "Mũ Phù Thủy Sao Băng",
+  "nameEn": "Starlight Wizard Hat",
+  "description": "Chiếc mũ chóp nhọn gắn ngôi sao vàng mang phép màu lên văn phòng!",
+  "descriptionEn": "A starry pointed wizard hat bringing magic to your desk!",
+  "category": "accessory",
+  "slot": "head",
+  "rarity": "epic",
+  "price": 135,
+  "minLevel": 4,
+  "image": "/content/assets/items/mu-phu-thuy.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

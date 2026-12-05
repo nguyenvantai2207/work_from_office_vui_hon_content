@@ -1,0 +1,38 @@
+{
+  "id": "vit-con",
+  "name": "Vịt Con Báo Deadline",
+  "nameEn": "Deadline Duckling",
+  "tagline": "Đến sớm làm gọn, tan làm đúng giờ!",
+  "taglineEn": "Arrive early, finish crisp, head home on time!",
+  "description": "Chú vịt vàng siêu năng nổ buổi sáng, luôn nhắc cả team hoàn thành việc sớm trước 19h.",
+  "descriptionEn": "A cheerful morning duckling who loves early check-ins and wrapping up before 7 PM.",
+  "rarity": "common",
+  "affinity": "early_bird",
+  "image": "/content/assets/pets/vit-con.png",
+  "accentColor": "#facc15",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Vịt con sơ sinh",
+    "Vịt con lạch bạch",
+    "Vịt con năng nổ",
+    "Vịt con chăm chỉ",
+    "Vịt con đúng giờ",
+    "Vịt con khỏe khoắn",
+    "Vịt con sành điệu",
+    "Vịt con siêu cấp",
+    "Vịt Con Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Baby Duckling",
+    "Waddling Duckling",
+    "Eager Duckling",
+    "Diligent Duckling",
+    "Early Bird Duck",
+    "Sporty Duckling",
+    "Stylish Duckling",
+    "Super Duckling",
+    "Graduated Duckling"
+  ],
+  "author": "@wfo-core"
+}

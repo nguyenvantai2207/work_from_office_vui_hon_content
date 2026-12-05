@@ -1,0 +1,19 @@
+{
+  "id": "ly-tra-sua",
+  "name": "Ly Trà Sữa Trân Châu",
+  "nameEn": "Boba Milk Tea",
+  "description": "Trà sữa full topping trân châu đường đen tiếp năng lượng buổi chiều!",
+  "descriptionEn": "Iced boba milk tea for sweet afternoon office recharge!",
+  "category": "accessory",
+  "slot": "hand",
+  "rarity": "common",
+  "price": 45,
+  "minLevel": 1,
+  "image": "/content/assets/items/ly-tra-sua.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "hao-quang-cau-vong",
+  "name": "Hào Quang Cầu Vồng",
+  "nameEn": "Rainbow Energy Aura",
+  "description": "Vòng sáng 7 sắc lan tỏa năng lượng tích cực khắp văn phòng!",
+  "descriptionEn": "A radiant rainbow halo spreading positive office vibes!",
+  "category": "accessory",
+  "slot": "aura",
+  "rarity": "epic",
+  "price": 160,
+  "minLevel": 5,
+  "image": "/content/assets/items/hao-quang-cau-vong.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

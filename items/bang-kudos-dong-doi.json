@@ -1,0 +1,19 @@
+{
+  "id": "bang-kudos-dong-doi",
+  "name": "Bảng Kudos Đồng Đội",
+  "nameEn": "Team Kudos Board",
+  "description": "Bảng ghim đầy giấy note cảm ơn và lời khen từ đồng nghiệp!",
+  "descriptionEn": "A corkboard filled with thank-you notes from teammates!",
+  "category": "decor",
+  "slot": "wall-right",
+  "rarity": "epic",
+  "price": 120,
+  "minLevel": 3,
+  "image": "/content/assets/items/bang-kudos-dong-doi.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

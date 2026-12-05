@@ -1,0 +1,19 @@
+{
+  "id": "goi-luoi-doc-sach",
+  "name": "Gối Lười Đọc Sách",
+  "nameEn": "Cozy Beanbag",
+  "description": "Chiếc gối lười êm ái để thú cưng nằm thư giãn mỗi giờ nghỉ trưa!",
+  "descriptionEn": "A squishy cozy beanbag for peaceful lunch breaks!",
+  "category": "decor",
+  "slot": "floor-left",
+  "rarity": "rare",
+  "price": 75,
+  "minLevel": 2,
+  "image": "/content/assets/items/goi-luoi-doc-sach.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

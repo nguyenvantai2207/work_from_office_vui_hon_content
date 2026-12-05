@@ -1,0 +1,19 @@
+{
+  "id": "hao-quang-anh-dao",
+  "name": "Hào Quang Hoa Anh Đào",
+  "nameEn": "Sakura Blossom Aura",
+  "description": "Cánh hoa anh đào hồng bay nhẹ quanh thú cưng cực thư giãn!",
+  "descriptionEn": "Gentle pink sakura petals floating around your pet!",
+  "category": "accessory",
+  "slot": "aura",
+  "rarity": "rare",
+  "price": 95,
+  "minLevel": 3,
+  "image": "/content/assets/items/hao-quang-anh-dao.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

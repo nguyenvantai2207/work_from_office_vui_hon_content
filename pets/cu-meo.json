@@ -1,0 +1,38 @@
+{
+  "id": "cu-meo",
+  "name": "Cú Mèo Kỹ Sư",
+  "nameEn": "Engineer Owl",
+  "tagline": "Điềm tĩnh, thông minh và bền bỉ mỗi ngày",
+  "taglineEn": "Calm, sharp, and steadily consistent every day",
+  "description": "Chú cú mèo thông thái đại diện cho tinh thần Mr/Ms Consistency — đều đặn và đáng tin cậy.",
+  "descriptionEn": "A wise little owl representing true Mr/Ms Consistency — steady and reliable every week.",
+  "rarity": "rare",
+  "affinity": "consistency",
+  "image": "/content/assets/pets/cu-meo.png",
+  "accentColor": "#9c6644",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Cú con sơ sinh",
+    "Cú con tò mò",
+    "Cú con tập bay",
+    "Cú con chăm chỉ",
+    "Cú con bền bỉ",
+    "Cú con khỏe khoắn",
+    "Cú con sành điệu",
+    "Cú con siêu cấp",
+    "Cú Mèo Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Baby Owl",
+    "Curious Owl",
+    "Fledgling Owl",
+    "Diligent Owl",
+    "Consistent Owl",
+    "Sporty Owl",
+    "Stylish Owl",
+    "Super Owl",
+    "Graduated Owl"
+  ],
+  "author": "@wfo-core"
+}

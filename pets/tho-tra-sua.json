@@ -1,0 +1,38 @@
+{
+  "id": "tho-tra-sua",
+  "name": "Thỏ Bông Trà Sữa",
+  "nameEn": "Boba Bunny",
+  "tagline": "Ngọt ngào, thân thiện, mê thả tim đồng đội",
+  "taglineEn": "Sweet, friendly, and always cheering teammates on",
+  "description": "Chú thỏ bông tai dài cực kỳ tình cảm, thích rủ đồng nghiệp ăn trưa và lan tỏa năng lượng vui vẻ.",
+  "descriptionEn": "A fluffy floppy-eared bunny who loves team lunches and spreading warm cheer hearts.",
+  "rarity": "rare",
+  "affinity": "kindness",
+  "image": "/content/assets/pets/tho-tra-sua.png",
+  "accentColor": "#f4a261",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Thỏ bông sơ sinh",
+    "Thỏ bông ham ăn",
+    "Thỏ bông nhảy nhót",
+    "Thỏ bông chăm chỉ",
+    "Thỏ bông thân thiện",
+    "Thỏ bông khỏe khoắn",
+    "Thỏ bông sành điệu",
+    "Thỏ bông siêu cấp",
+    "Thỏ Bông Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Baby Bunny",
+    "Hungry Bunny",
+    "Hopping Bunny",
+    "Diligent Bunny",
+    "Friendly Bunny",
+    "Sporty Bunny",
+    "Stylish Bunny",
+    "Super Bunny",
+    "Graduated Bunny"
+  ],
+  "author": "@wfo-core"
+}

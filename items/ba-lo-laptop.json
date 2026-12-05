@@ -1,0 +1,19 @@
+{
+  "id": "ba-lo-laptop",
+  "name": "Ba Lô Laptop Đi Làm",
+  "nameEn": "Office Laptop Backpack",
+  "description": "Chiếc ba lô xanh quen thuộc của dân công sở đi làm mỗi sáng!",
+  "descriptionEn": "The classic blue backpack of every proud office commuter!",
+  "category": "accessory",
+  "slot": "back",
+  "rarity": "common",
+  "price": 45,
+  "minLevel": 1,
+  "image": "/content/assets/items/ba-lo-laptop.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

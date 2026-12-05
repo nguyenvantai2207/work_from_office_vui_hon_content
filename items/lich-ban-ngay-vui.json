@@ -1,0 +1,19 @@
+{
+  "id": "lich-ban-ngay-vui",
+  "name": "Lịch Bàn Đếm Ngày Vui",
+  "nameEn": "Happy Days Calendar",
+  "description": "Tờ lịch nhỏ đánh dấu những ngày lên văn phòng tràn đầy tiếng cười!",
+  "descriptionEn": "A cute wall calendar marking every cheerful office day!",
+  "category": "decor",
+  "slot": "wall-right",
+  "rarity": "common",
+  "price": 40,
+  "minLevel": 1,
+  "image": "/content/assets/items/lich-ban-ngay-vui.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

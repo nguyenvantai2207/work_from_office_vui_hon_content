@@ -1,0 +1,19 @@
+{
+  "id": "dua-phep-ngoi-sao",
+  "name": "Đũa Phép Ngôi Sao",
+  "nameEn": "Starlight Magic Wand",
+  "description": "Vẫy một cái là hết mệt mỏi, tràn đầy cảm hứng sáng tạo!",
+  "descriptionEn": "One wave brings sparkles of creativity to your workday!",
+  "category": "accessory",
+  "slot": "hand",
+  "rarity": "epic",
+  "price": 130,
+  "minLevel": 4,
+  "image": "/content/assets/items/dua-phep-ngoi-sao.svg",
+  "placement": {
+    "offsetX": 0,
+    "offsetY": 0,
+    "scale": 1
+  },
+  "author": "@wfo-core"
+}

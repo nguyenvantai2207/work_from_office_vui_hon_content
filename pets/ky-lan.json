@@ -1,0 +1,38 @@
+{
+  "id": "ky-lan",
+  "name": "Kỳ Lân Cầu Vồng",
+  "nameEn": "Rainbow Unicorn",
+  "tagline": "Loài siêu hiếm tỏa năng lượng tích cực!",
+  "taglineEn": "A rare burst of positive rainbow energy!",
+  "description": "Chú kỳ lân siêu hiếm với bờm cầu vồng rực rỡ, xuất hiện khi bạn duy trì tinh thần thể thao sôi nổi.",
+  "descriptionEn": "An epic baby unicorn with a pastel rainbow mane, drawn to active sports enthusiasts.",
+  "rarity": "epic",
+  "affinity": "sport_spirit",
+  "image": "/content/assets/pets/ky-lan.png",
+  "accentColor": "#c084fc",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Kỳ lân sơ sinh",
+    "Kỳ lân tinh nghịch",
+    "Kỳ lân phi nước đại",
+    "Kỳ lân chăm chỉ",
+    "Kỳ lân tỏa sáng",
+    "Kỳ lân khỏe khoắn",
+    "Kỳ lân sành điệu",
+    "Kỳ lân huyền thoại",
+    "Kỳ Lân Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Baby Unicorn",
+    "Playful Unicorn",
+    "Galloping Unicorn",
+    "Diligent Unicorn",
+    "Radiant Unicorn",
+    "Sporty Unicorn",
+    "Stylish Unicorn",
+    "Legendary Unicorn",
+    "Graduated Unicorn"
+  ],
+  "author": "@wfo-core"
+}
