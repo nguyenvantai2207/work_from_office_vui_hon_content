@@ -1,0 +1,14 @@
+{
+  "id": "ta-tay-fit",
+  "name": "Tạ Tay Mini fit.eta",
+  "nameEn": "fit.eta Mini Dumbbell",
+  "description": "Đặt cạnh tổ để nhắc nhau vận động tay vai giữa giờ code!",
+  "descriptionEn": "Placed beside the nest as a fun reminder to stretch your arms between commits!",
+  "category": "decor",
+  "slot": "floor-right",
+  "price": 45,
+  "minLevel": 2,
+  "image": "/content/assets/items/ta-tay-fit.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@fit-eta"
+}

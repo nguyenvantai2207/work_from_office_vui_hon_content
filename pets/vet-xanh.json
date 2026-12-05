@@ -1,0 +1,38 @@
+{
+  "id": "vet-xanh",
+  "name": "Vẹt Xanh Năng Lượng",
+  "nameEn": "Energetic Green Parrot",
+  "tagline": "Đeo băng đô sẵn sàng lên văn phòng mỗi sáng",
+  "taglineEn": "Headband on, ready to hit the office every morning",
+  "description": "Chú vẹt hoạt bát thích rủ đồng nghiệp đứng dậy lấy nước và giãn cơ giữa giờ.",
+  "descriptionEn": "A cheerful parrot who loves inviting teammates to grab water and stretch between tasks.",
+  "rarity": "common",
+  "affinity": "sport_spirit",
+  "image": "/content/assets/pets/vet-xanh.png",
+  "accentColor": "#5cb838",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Vẹt sơ sinh",
+    "Vẹt ham ăn",
+    "Vẹt tập bay",
+    "Vẹt chăm chỉ",
+    "Vẹt năng động",
+    "Vẹt fit.eta",
+    "Vẹt sành điệu",
+    "Vẹt siêu sao",
+    "Vẹt Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Hatchling Parrot",
+    "Hungry Parrot",
+    "Fluttering Parrot",
+    "Diligent Parrot",
+    "Active Parrot",
+    "fit.eta Parrot",
+    "Stylish Parrot",
+    "Superstar Parrot",
+    "Graduated Parrot"
+  ],
+  "author": "@wfo-core"
+}

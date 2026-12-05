@@ -1,0 +1,14 @@
+{
+  "id": "den-long",
+  "name": "Đèn Lồng May Mắn",
+  "nameEn": "Lucky Lantern",
+  "description": "Treo trên cành cây mang lại không khí ấm áp và may mắn cho cả tổ.",
+  "descriptionEn": "Hangs from the branch to bring warm vibes and good luck to your nest.",
+  "category": "decor",
+  "slot": "hanging",
+  "price": 60,
+  "minLevel": 3,
+  "image": "/content/assets/items/den-long.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@wfo-core"
+}

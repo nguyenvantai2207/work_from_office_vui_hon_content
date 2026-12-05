@@ -1,0 +1,38 @@
+{
+  "id": "rong-nho",
+  "name": "Rồng Nhỏ Ngự Lâm",
+  "nameEn": "Emerald Baby Dragon",
+  "tagline": "Loài hiếm truyền lửa cho cả văn phòng",
+  "taglineEn": "A rare dragon sparking energy across the whole office",
+  "description": "Chú rồng ngọc bích thân thiện, luôn cổ vũ mọi người hoàn thành mục tiêu tuần cùng nhau.",
+  "descriptionEn": "A friendly jade dragon cheering everyone on to hit the weekly company energy goal together.",
+  "rarity": "epic",
+  "affinity": "consistency",
+  "image": "/content/assets/pets/rong-nho.png",
+  "accentColor": "#28a69a",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Rồng sơ sinh",
+    "Rồng vỗ cánh",
+    "Rồng tập bay",
+    "Rồng chăm chỉ",
+    "Rồng phun tia sáng",
+    "Rồng fit.eta",
+    "Rồng hiệp sĩ",
+    "Rồng tối thượng",
+    "Rồng Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Hatchling Dragon",
+    "Flapping Dragon",
+    "Gliding Dragon",
+    "Diligent Dragon",
+    "Spark Dragon",
+    "fit.eta Dragon",
+    "Knight Dragon",
+    "Supreme Dragon",
+    "Graduated Dragon"
+  ],
+  "author": "@wfo-core"
+}

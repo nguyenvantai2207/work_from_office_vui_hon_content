@@ -1,0 +1,38 @@
+{
+  "id": "cao-lua",
+  "name": "Cáo Lửa Nhanh Nhẹn",
+  "nameEn": "Swift Fire Fox",
+  "tagline": "Nhắc bạn đừng ngồi lì quá 60 phút nhé",
+  "taglineEn": "Reminds you never to sit still for over 60 minutes",
+  "description": "Chú cáo lanh lợi với chiếc đuôi bông mềm, chuyên săn rương sáng sớm ở văn phòng.",
+  "descriptionEn": "A clever little fox with a fluffy tail who specializes in hunting Early Bird chests at the office.",
+  "rarity": "rare",
+  "affinity": "early_bird",
+  "image": "/content/assets/pets/cao-lua.png",
+  "accentColor": "#eb6a34",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Cáo nhỏ xíu",
+    "Cáo tò mò",
+    "Cáo tinh nghịch",
+    "Cáo chuyên cần",
+    "Cáo chạy nhanh",
+    "Cáo fit.eta",
+    "Cáo phong độ",
+    "Cáo huyền thoại",
+    "Cáo Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Baby Fox",
+    "Curious Fox",
+    "Playful Fox",
+    "Dedicated Fox",
+    "Sprinter Fox",
+    "fit.eta Fox",
+    "Dashing Fox",
+    "Legendary Fox",
+    "Graduated Fox"
+  ],
+  "author": "@wfo-core"
+}

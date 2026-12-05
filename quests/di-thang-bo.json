@@ -1,0 +1,25 @@
+{
+  "id": "di-thang-bo",
+  "title": "Đi thang bộ thay thang máy",
+  "titleEn": "Take the stairs instead of the elevator",
+  "description": "Chọn cầu thang bộ khi di chuyển giữa các tầng hoặc lên văn phòng hôm nay.",
+  "descriptionEn": "Choose the stairs when moving between floors or arriving at the office today.",
+  "icon": "🪜",
+  "category": "movement",
+  "expReward": 12,
+  "coinReward": 8,
+  "maxPerDay": 1,
+  "cooldownMinutes": 0,
+  "timerSeconds": 0,
+  "requiresOfficeCheckin": true,
+  "allowNote": false,
+  "steps": [
+    "Đi bộ ít nhất 2 tầng bằng cầu thang bộ",
+    "Bước đều nhịp, giữ lưng thẳng"
+  ],
+  "stepsEn": [
+    "Climb at least 2 flights of stairs",
+    "Keep a steady pace with good posture"
+  ],
+  "author": "@fit-eta"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "cup-fit-eta",
+  "name": "Cúp Mr/Ms Consistency",
+  "nameEn": "Mr/Ms Consistency Trophy",
+  "description": "Biểu tượng duy nhất của fit.eta: không tranh đua thắng thua, chỉ cần đều đặn bền bỉ!",
+  "descriptionEn": "The signature fit.eta honor: no competition, just celebrating steady consistency!",
+  "category": "decor",
+  "slot": "wall-right",
+  "price": 90,
+  "minLevel": 3,
+  "image": "/content/assets/items/cup-fit-eta.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@fit-eta"
+}

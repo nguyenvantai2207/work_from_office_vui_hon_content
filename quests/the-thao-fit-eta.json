@@ -1,0 +1,25 @@
+{
+  "id": "the-thao-fit-eta",
+  "title": "Hoạt động thể thao fit.eta",
+  "titleEn": "fit.eta Sports Session",
+  "description": "Chạy bộ, cầu lông, bóng bàn, gym, yoga, đạp xe… cùng hội fit.eta hôm nay!",
+  "descriptionEn": "Running, badminton, ping-pong, gym, yoga, cycling… log your fit.eta workout today!",
+  "icon": "🏅",
+  "category": "sport",
+  "expReward": 22,
+  "coinReward": 15,
+  "maxPerDay": 1,
+  "cooldownMinutes": 0,
+  "timerSeconds": 0,
+  "requiresOfficeCheckin": false,
+  "allowNote": true,
+  "steps": [
+    "Thực hiện ít nhất 20 phút vận động thể thao",
+    "Ghi chú ngắn môn thể thao của bạn để truyền cảm hứng cho đồng nghiệp"
+  ],
+  "stepsEn": [
+    "Complete at least 20 minutes of sports or exercise",
+    "Add a short note to inspire your colleagues"
+  ],
+  "author": "@fit-eta"
+}

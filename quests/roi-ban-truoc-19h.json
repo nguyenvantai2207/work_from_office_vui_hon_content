@@ -1,0 +1,27 @@
+{
+  "id": "roi-ban-truoc-19h",
+  "title": "Thu xếp rời bàn trước 19:00",
+  "titleEn": "Wrap up & leave desk before 7 PM",
+  "description": "Khuyến khích làm việc hiệu quả ban ngày và về nghỉ ngơi đúng giờ! Mở nhận thưởng từ 17:30 đến 19:00.",
+  "descriptionEn": "Work smart during the day and head home on time to recharge! Available from 17:30 to 19:00.",
+  "icon": "🌇",
+  "category": "movement",
+  "expReward": 10,
+  "coinReward": 8,
+  "maxPerDay": 1,
+  "cooldownMinutes": 0,
+  "timerSeconds": 0,
+  "requiresOfficeCheckin": true,
+  "availableFrom": "17:30",
+  "availableUntil": "19:00",
+  "allowNote": false,
+  "steps": [
+    "Lưu lại việc đang làm dở để mai tiếp tục",
+    "Dọn gọn bàn làm việc, tắt màn hình và về nghỉ ngơi trước 19:00"
+  ],
+  "stepsEn": [
+    "Save your work cleanly for tomorrow",
+    "Tidy up your desk, power down and head home before 7 PM"
+  ],
+  "author": "@fit-eta"
+}

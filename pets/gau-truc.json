@@ -1,0 +1,38 @@
+{
+  "id": "gau-truc",
+  "name": "Gấu Trúc Chill",
+  "nameEn": "Chill Baby Panda",
+  "tagline": "Cầm măng xanh, nhắc bạn uống nước đều đặn",
+  "taglineEn": "Bamboo in paw, reminding you to stay hydrated",
+  "description": "Phong thái ung dung tự tại, nhưng hễ tới giờ giãn cơ 2 phút là đứng dậy đầu tiên.",
+  "descriptionEn": "Calm and zen all day, yet always the first to stand up for the 2-minute stretch break.",
+  "rarity": "rare",
+  "affinity": "hydration_stretch",
+  "image": "/content/assets/pets/gau-truc.png",
+  "accentColor": "#4f9a43",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Gấu con mới nở",
+    "Gấu gặm măng",
+    "Gấu lăn tròn",
+    "Gấu chuyên cần",
+    "Gấu thái cực",
+    "Gấu fit.eta",
+    "Gấu sành điệu",
+    "Gấu đại sư",
+    "Gấu Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Baby Panda",
+    "Bamboo Panda",
+    "Rolling Panda",
+    "Dedicated Panda",
+    "Tai Chi Panda",
+    "fit.eta Panda",
+    "Stylish Panda",
+    "Master Panda",
+    "Graduated Panda"
+  ],
+  "author": "@wfo-core"
+}

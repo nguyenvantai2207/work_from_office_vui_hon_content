@@ -1,0 +1,38 @@
+{
+  "id": "meo-cam",
+  "name": "Mèo Cam Mũm Mĩm",
+  "nameEn": "Chubby Orange Kitty",
+  "tagline": "Thích nắng sáng ở văn phòng và cà phê sữa đá",
+  "taglineEn": "Loves morning office sunshine and iced coffee",
+  "description": "Trông tròn trịa thế thôi chứ lên văn phòng đều đặn và rất thích đi thang bộ cùng team.",
+  "descriptionEn": "Looks round and cozy, yet shows up regularly and loves taking the stairs with the team.",
+  "rarity": "common",
+  "affinity": "kindness",
+  "image": "/content/assets/pets/meo-cam.png",
+  "accentColor": "#f08c2e",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Mèo con mới nở",
+    "Mèo ham chơi",
+    "Mèo duỗi lưng",
+    "Mèo chuyên cần",
+    "Mèo nhanh nhẹn",
+    "Mèo fit.eta",
+    "Mèo sành điệu",
+    "Mèo trưởng nhóm",
+    "Mèo Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Newborn Kitty",
+    "Playful Kitty",
+    "Stretching Kitty",
+    "Dedicated Kitty",
+    "Nimble Kitty",
+    "fit.eta Kitty",
+    "Stylish Kitty",
+    "Team Lead Kitty",
+    "Graduated Kitty"
+  ],
+  "author": "@wfo-core"
+}

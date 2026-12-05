@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FitEtaQuest",
+  "type": "object",
+  "required": ["id", "title", "description", "icon", "category", "expReward", "coinReward", "maxPerDay"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "title": { "type": "string", "minLength": 3, "maxLength": 60 },
+    "description": { "type": "string", "minLength": 4, "maxLength": 180 },
+    "icon": { "type": "string", "minLength": 1, "maxLength": 8 },
+    "category": { "type": "string", "enum": ["hydration", "stretch", "movement", "sport"] },
+    "expReward": { "type": "integer", "minimum": 1, "maximum": 100 },
+    "coinReward": { "type": "integer", "minimum": 1, "maximum": 100 },
+    "maxPerDay": { "type": "integer", "minimum": 1, "maximum": 10 },
+    "cooldownMinutes": { "type": "integer", "minimum": 0, "maximum": 240 },
+    "timerSeconds": { "type": "integer", "minimum": 0, "maximum": 600 },
+    "requiresOfficeCheckin": { "type": "boolean" },
+    "availableFrom": { "type": "string", "pattern": "^\\d{2}:\\d{2}$" },
+    "availableUntil": { "type": "string", "pattern": "^\\d{2}:\\d{2}$" },
+    "allowNote": { "type": "boolean" },
+    "steps": { "type": "array", "items": { "type": "string" } },
+    "author": { "type": "string", "maxLength": 40 }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "kinh-cyber",
+  "name": "Kính Cyber Phát Sáng",
+  "nameEn": "Neon Cyber Visor",
+  "description": "Mắt kính tương lai phát sáng cực ngầu lòi, sẵn sàng quét mọi bug trong 1 nốt nhạc!",
+  "descriptionEn": "Futuristic glowing neon visor — ready to spot every bug in style!",
+  "category": "accessory",
+  "slot": "eyes",
+  "rarity": "rare",
+  "price": 80,
+  "minLevel": 2,
+  "image": "/content/assets/items/kinh-cyber.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@wfo-core"
+}

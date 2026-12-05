@@ -1,0 +1,15 @@
+{
+  "id": "canh-mecha",
+  "name": "Cánh Cơ Khí Turbo",
+  "nameEn": "Turbo Mecha Wings",
+  "description": "Bộ cánh phản lực cực ngầu chuẩn dân Automotive — bật turbo lên văn phòng mỗi sáng!",
+  "descriptionEn": "Epic turbo-charged mechanical wings for automotive & tech heroes!",
+  "category": "accessory",
+  "slot": "back",
+  "rarity": "epic",
+  "price": 140,
+  "minLevel": 3,
+  "image": "/content/assets/items/canh-mecha.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@wfo-core"
+}

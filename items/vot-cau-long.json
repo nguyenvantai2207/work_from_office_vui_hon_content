@@ -1,0 +1,15 @@
+{
+  "id": "vot-cau-long",
+  "name": "Vợt Cầu Lông fit.eta",
+  "nameEn": "fit.eta Badminton Racket",
+  "description": "Cầm sẵn vợt đợi tan làm ra sân làm vài set cùng đồng nghiệp!",
+  "descriptionEn": "Racket in paw, ready for an after-work badminton match with teammates!",
+  "category": "accessory",
+  "slot": "hand",
+  "rarity": "common",
+  "price": 45,
+  "minLevel": 1,
+  "image": "/content/assets/items/vot-cau-long.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@fit-eta"
+}

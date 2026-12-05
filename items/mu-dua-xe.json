@@ -1,0 +1,15 @@
+{
+  "id": "mu-dua-xe",
+  "name": "Mũ Đua Xe Automotive",
+  "nameEn": "Automotive Racing Helmet",
+  "description": "Mũ bảo hiểm tay đua tốc độ dành riêng cho hội đam mê xe cộ!",
+  "descriptionEn": "Sleek racing driver helmet crafted for automotive enthusiasts!",
+  "category": "accessory",
+  "slot": "head",
+  "rarity": "rare",
+  "price": 85,
+  "minLevel": 2,
+  "image": "/content/assets/items/mu-dua-xe.svg",
+  "placement": { "offsetX": 0, "offsetY": -4, "scale": 1.05 },
+  "author": "@wfo-core"
+}

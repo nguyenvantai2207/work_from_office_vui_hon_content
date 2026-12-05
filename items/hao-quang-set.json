@@ -1,0 +1,15 @@
+{
+  "id": "hao-quang-set",
+  "name": "Hào Quang Siêu Năng Lượng",
+  "nameEn": "Super Spark Aura",
+  "description": "Tỏa hào quang sét vàng xanh cực chất như trạng thái Super Saiyan sau khi tập fit.eta!",
+  "descriptionEn": "Radiates electric golden-cyan energy behind your pet — full fit.eta power mode!",
+  "category": "accessory",
+  "slot": "aura",
+  "rarity": "epic",
+  "price": 150,
+  "minLevel": 4,
+  "image": "/content/assets/items/hao-quang-set.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@fit-eta"
+}

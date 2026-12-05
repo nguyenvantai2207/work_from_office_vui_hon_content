@@ -1,0 +1,27 @@
+{
+  "id": "uong-nuoc-dung-day",
+  "title": "Đứng dậy & uống 1 cốc nước",
+  "titleEn": "Stand up & drink a glass of water",
+  "description": "Đừng ngồi lì quá lâu! Đứng dậy đi tới pantry lấy 1 cốc nước đầy và thư giãn mắt 30 giây.",
+  "descriptionEn": "Don't sit too long! Walk to the pantry for a full glass of water and rest your eyes for 30 seconds.",
+  "icon": "💧",
+  "category": "hydration",
+  "expReward": 8,
+  "coinReward": 5,
+  "maxPerDay": 3,
+  "cooldownMinutes": 45,
+  "timerSeconds": 0,
+  "requiresOfficeCheckin": true,
+  "allowNote": false,
+  "steps": [
+    "Đứng dậy khỏi ghế làm việc",
+    "Đi bộ ra khu lấy nước và uống 1 cốc nước lọc",
+    "Nhìn xa khỏi màn hình máy tính 20 giây để dịu mắt"
+  ],
+  "stepsEn": [
+    "Stand up from your desk",
+    "Walk to the water station and drink a full glass",
+    "Look away from your screen for 20 seconds to relax your eyes"
+  ],
+  "author": "@fit-eta"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ao-choang-anh-hung",
+  "name": "Áo Choàng Siêu Anh Hùng",
+  "nameEn": "Crimson Hero Cape",
+  "description": "Chiếc áo choàng đỏ tung bay đầy khí chất của chiến binh chuyên cần.",
+  "descriptionEn": "A flowing crimson cape worn by office legends and early-bird champions.",
+  "category": "accessory",
+  "slot": "back",
+  "rarity": "rare",
+  "price": 75,
+  "minLevel": 2,
+  "image": "/content/assets/items/ao-choang-anh-hung.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@wfo-core"
+}

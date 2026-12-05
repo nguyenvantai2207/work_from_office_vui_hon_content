@@ -1,0 +1,14 @@
+{
+  "id": "bang-do-fit-eta",
+  "name": "Băng Đô fit.eta",
+  "nameEn": "fit.eta Sport Headband",
+  "description": "Biểu tượng tinh thần thể thao fit.eta — đeo lên là thấy tràn đầy năng lượng!",
+  "descriptionEn": "Symbol of the fit.eta sports spirit — instant energy boost!",
+  "category": "accessory",
+  "slot": "head",
+  "price": 25,
+  "minLevel": 1,
+  "image": "/content/assets/items/bang-do-fit-eta.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@fit-eta"
+}

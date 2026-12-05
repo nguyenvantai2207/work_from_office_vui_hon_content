@@ -1,0 +1,14 @@
+{
+  "id": "khan-choang",
+  "name": "Khăn Choàng Điều Hòa",
+  "nameEn": "AC Survival Scarf",
+  "description": "Vũ khí sinh tồn khi điều hòa văn phòng bật 20 độ C.",
+  "descriptionEn": "Essential survival gear when the office AC is cranked down to 20°C.",
+  "category": "accessory",
+  "slot": "neck",
+  "price": 35,
+  "minLevel": 2,
+  "image": "/content/assets/items/khan-choang.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@wfo-core"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "kiem-anh-sang",
+  "name": "Kiếm Ánh Sáng Fix Bug",
+  "nameEn": "Bug-Slayer Energy Sword",
+  "description": "Thanh kiếm năng lượng ngầu lòi giúp thú cưng bảo vệ tổ và chém bay deadline!",
+  "descriptionEn": "A glowing plasma blade to protect the nest and slice through deadlines!",
+  "category": "accessory",
+  "slot": "hand",
+  "rarity": "epic",
+  "price": 130,
+  "minLevel": 3,
+  "image": "/content/assets/items/kiem-anh-sang.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@wfo-core"
+}

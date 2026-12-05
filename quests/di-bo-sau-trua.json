@@ -1,0 +1,25 @@
+{
+  "id": "di-bo-sau-trua",
+  "title": "Đi bộ nhẹ sau bữa trưa",
+  "titleEn": "Post-lunch light walk",
+  "description": "Đi dạo 5–10 phút cùng đồng nghiệp sau khi ăn trưa giúp tiêu hóa tốt và chiều không buồn ngủ.",
+  "descriptionEn": "Take a 5–10 minute walk with teammates after lunch to boost digestion and beat the afternoon slump.",
+  "icon": "🚶",
+  "category": "movement",
+  "expReward": 15,
+  "coinReward": 10,
+  "maxPerDay": 1,
+  "cooldownMinutes": 0,
+  "timerSeconds": 0,
+  "requiresOfficeCheckin": true,
+  "allowNote": true,
+  "steps": [
+    "Rủ thêm đồng nghiệp đi dạo quanh tòa nhà hoặc công viên gần văn phòng",
+    "Duy trì 5–10 phút bước đều trước khi quay lại bàn"
+  ],
+  "stepsEn": [
+    "Invite a teammate for a short stroll around the building or nearby park",
+    "Keep walking for 5–10 minutes before heading back"
+  ],
+  "author": "@fit-eta"
+}

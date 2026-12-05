@@ -1,0 +1,14 @@
+{
+  "id": "ly-ca-phe",
+  "name": "Cà Phê Sáng Văn Phòng",
+  "nameEn": "Morning Office Coffee",
+  "description": "Mở đầu ngày làm việc tỉnh táo, thơm lừng cả tổ thú.",
+  "descriptionEn": "Kickstart the workday with a warm, aromatic cup right beside the nest.",
+  "category": "decor",
+  "slot": "floor-left",
+  "price": 30,
+  "minLevel": 1,
+  "image": "/content/assets/items/ly-ca-phe.svg",
+  "placement": { "offsetX": 0, "offsetY": 0, "scale": 1 },
+  "author": "@wfo-core"
+}

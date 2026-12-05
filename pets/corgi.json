@@ -1,0 +1,38 @@
+{
+  "id": "corgi",
+  "name": "Cún Corgi Vui Tính",
+  "nameEn": "Happy Corgi Pup",
+  "tagline": "Chân ngắn nhưng đi bộ sau bữa trưa cực nhanh",
+  "taglineEn": "Short legs, surprisingly fast at post-lunch walks",
+  "description": "Lúc nào cũng vẫy đuôi chào anh chị em mỗi khi ai đó check-in tại văn phòng.",
+  "descriptionEn": "Always wagging its tail to greet teammates whenever someone checks in at the office.",
+  "rarity": "common",
+  "affinity": "active_mover",
+  "image": "/content/assets/pets/corgi.png",
+  "accentColor": "#e39c3d",
+  "stageNames": [
+    "Quả trứng bí ẩn",
+    "Corgi tí hon",
+    "Corgi lon ton",
+    "Corgi dạo phố",
+    "Corgi chăm chỉ",
+    "Corgi chạy bộ",
+    "Corgi fit.eta",
+    "Corgi sành điệu",
+    "Corgi bền bỉ",
+    "Corgi Tốt Nghiệp"
+  ],
+  "stageNamesEn": [
+    "Mystery Egg",
+    "Tiny Corgi",
+    "Waddling Corgi",
+    "Strolling Corgi",
+    "Diligent Corgi",
+    "Jogging Corgi",
+    "fit.eta Corgi",
+    "Stylish Corgi",
+    "Consistent Corgi",
+    "Graduated Corgi"
+  ],
+  "author": "@wfo-core"
+}

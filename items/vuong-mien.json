@@ -1,0 +1,15 @@
+{
+  "id": "vuong-mien",
+  "name": "Vương Miện Bền Bỉ",
+  "nameEn": "Consistency Crown",
+  "description": "Dành tặng cho hành trình kiên trì và tốt hơn mỗi ngày của chính bạn (Better Me).",
+  "descriptionEn": "A crown celebrating your own daily steady habit — Better Me every day!",
+  "category": "accessory",
+  "slot": "head",
+  "rarity": "epic",
+  "price": 120,
+  "minLevel": 4,
+  "image": "/content/assets/items/vuong-mien.svg",
+  "placement": { "offsetX": 0, "offsetY": -4, "scale": 0.95 },
+  "author": "@wfo-core"
+}
