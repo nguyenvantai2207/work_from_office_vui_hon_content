@@ -37,7 +37,7 @@ const VALID_SLOTS = new Set([
   "hanging",
   "wall-right",
 ]);
-const VALID_QUEST_CATS = new Set(["hydration", "stretch", "movement", "sport"]);
+const VALID_QUEST_CATS = new Set(["hydration", "stretch", "movement", "sport", "social", "wellness"]);
 
 const DANGEROUS_SVG_RE =
   /<\s*script\b|on[a-z]+\s*=|javascript:|data:text\/html|<\s*foreignObject\b|<\s*iframe\b|<\s*embed\b|<\s*object\b/i;

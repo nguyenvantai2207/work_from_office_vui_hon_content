@@ -1,0 +1,25 @@
+{
+  "id": "ca-phe-dong-nghiep",
+  "title": "Cà phê / ăn trưa cùng đồng nghiệp",
+  "titleEn": "Coffee or lunch with a teammate",
+  "description": "Dành 15 phút trò chuyện trực tiếp cùng đồng nghiệp tại văn phòng để thêm gắn kết!",
+  "descriptionEn": "Spend 15 minutes chatting in person over coffee or lunch to stay connected!",
+  "icon": "☕",
+  "category": "social",
+  "expReward": 14,
+  "coinReward": 10,
+  "maxPerDay": 1,
+  "cooldownMinutes": 0,
+  "timerSeconds": 0,
+  "requiresOfficeCheckin": true,
+  "allowNote": true,
+  "steps": [
+    "Rủ 1 đồng nghiệp (hoặc cả nhóm nhỏ) đi pha cà phê hoặc ăn trưa cùng nhau",
+    "Tạm rời màn hình và trò chuyện thoải mái"
+  ],
+  "stepsEn": [
+    "Invite a teammate (or small group) for a coffee break or lunch together",
+    "Step away from screens and enjoy a real conversation"
+  ],
+  "author": "@wfo-core"
+}
